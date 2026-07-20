@@ -1,0 +1,201 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#F8F4EC,#EADBC8);
+
+min-height:100vh;
+
+padding:30px;
+
+text-align:center;
+
+}
+
+header{
+margin-bottom:40px;
+}
+
+header h1{
+color:#5E4632;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+color:#7A6652;
+}
+
+.lugares{
+
+max-width:1200px;
+
+margin:auto;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:25px;
+
+}
+
+.card{
+
+background:#EFE3D3;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 30px rgba(0,0,0,.18);
+
+}
+
+.card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.card h2{
+
+margin-top:15px;
+
+color:#5E4632;
+
+}
+
+.card p{
+
+padding:15px;
+
+color:#6F5A47;
+
+min-height:70px;
+
+}
+
+.card button{
+
+margin-bottom:20px;
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:30px;
+
+font-size:17px;
+
+background:#D4B996;
+
+color:#4A3728;
+
+cursor:pointer;
+
+transition:.3s;
+
+font-weight:bold;
+
+}
+
+.card button:hover{
+
+background:#B08968;
+
+color:white;
+
+transform:scale(1.05);
+
+}
+
+.animacao{
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.figura{
+    position: absolute;
+    width: 120px;
+    bottom: -150px;
+    animation: subir 4s ease-in-out forwards;
+}
+
+.figura1{
+    left: 20%;
+}
+
+.figura2{
+    right: 20%;
+}
+
+@keyframes subir{
+
+    0%{
+        transform: translateY(0) scale(.8);
+        opacity:0;
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    100%{
+        transform: translateY(-120vh) scale(1.2);
+        opacity:0;
+    }
+
+}
+
+#figurinhas{
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.figurinha{
+    position: absolute;
+    bottom: -120px;
+    animation: subir linear forwards;
+}
+
+.figurinha img{
+    display: block;
+}
+
+@keyframes subir{
+
+    from{
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    to{
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
